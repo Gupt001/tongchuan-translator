@@ -1,0 +1,32 @@
+name: zh_th_translator
+description: 多语言实时语音翻译 - 基于阿里云百炼实时同传大模型
+publish_to: 'none'
+version: 1.2.2+5
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # 麦克风录音，输出 16kHz PCM 流
+  record: ^6.0.0
+  # 播放译文语音
+  audioplayers: ^6.1.0
+  # 拍照 / 相册选图（拍照翻译）
+  image_picker: ^1.1.2
+  # 系统朗读（打字翻译结果朗读）
+  flutter_tts: ^4.2.0
+  http: ^1.2.2
+  # 保存设置（API Key 等）
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/app_icon.png

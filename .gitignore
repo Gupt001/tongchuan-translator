@@ -1,0 +1,28 @@
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+android/local.properties
+android/.gradle/
+ios/Pods/
+ios/Flutter/Generated.xcconfig
+
+# 签名密钥（绝不上传，请自行备份）
+android/key.properties
+*.jks
+*.keystore
+
+# 打包产物与大文件（放到 GitHub Releases）
+*.apk
+*.aab
+*.mp4
+promo/music.wav
+
+# 本地实测用的 Key 目录
+test_live/key.txt
+
+# 旧安装包
+旧版本/
